@@ -1,7 +1,7 @@
 # =========================
 # Build Stage
 # =========================
-FROM rust:1.99-slim AS builder
+FROM rust:1.101-slim AS builder
 
 WORKDIR /app
 
